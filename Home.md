@@ -15,4 +15,4 @@
 
 #### Project overview state
 
-![Project overview graph](https://www.lucidchart.com/publicSegments/view/53eda406-3bac-462c-93db-2bbb0a008db6/image.png)
+![Project overview graph](https://www.lucidchart.com/publicSegments/view/53eda4c6-ef34-4c96-815e-57aa0a00c49d/image.png)
