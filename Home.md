@@ -13,6 +13,6 @@
 
 ===
 
-#### Project overview state
+#### Project overview
 
 ![Project overview graph](https://www.lucidchart.com/publicSegments/view/5482313b-dfcc-46aa-a7b9-51260a00885f/image.png)
