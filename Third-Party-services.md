@@ -14,3 +14,5 @@
 - [Discourse](http://discourse.org) _Public Forum_
 - [Mandrill](http://mandrillapp.com) _Email Confirmation_
 - [MailChimp](http://mailchimp.com) _Email Newsletter and Subscriptions_
+- [CloudFlare](http://cloudflare.com) _DNS manager_
+- [HiveWallet](http://hivewallet.com) _Bitcoin Wallet_
