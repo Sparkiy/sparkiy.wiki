@@ -16,3 +16,4 @@
 - [MailChimp](http://mailchimp.com) _Email Newsletter and Subscriptions_
 - [CloudFlare](http://cloudflare.com) _DNS manager_
 - [HiveWallet](http://hivewallet.com) _Bitcoin Wallet_
+- [GratiPay](https://gratipay.com/sparkiy/) _GitHub tips_
