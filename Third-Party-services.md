@@ -4,7 +4,7 @@
 - [Office 365](http://portal.office.com) _Email, Documents Storage and Communication management_
 - [GitHub](http://github.com)
 - [Azure](http://portal.azure.com) _Cloud Web, Services_
-- [Bitnami](https://bitnami.com) _Cloud apps management_
+- [Bitnami](https://azure.bitnami.com/) _Cloud apps management_
 
 ### Services
 - [BetterCMS](http://bettercms.com) _Home page and Blog CMS_
