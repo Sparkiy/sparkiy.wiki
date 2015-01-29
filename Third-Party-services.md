@@ -14,6 +14,9 @@
 - [Discourse](http://discourse.org) _Public Forum_
 - [Mandrill](http://mandrillapp.com) _Email Confirmation_
 - [MailChimp](http://mailchimp.com) _Email Newsletter and Subscriptions_
+- [Typeform](http://typeform.com) _Form creation_
 - [CloudFlare](http://cloudflare.com) _DNS manager_
 - [HiveWallet](http://hivewallet.com) _Bitcoin Wallet_
 - [GratiPay](https://gratipay.com/sparkiy/) _GitHub tips_
+- [Raygun](http://raygun.io) _Error logging and Issue integration_
+- [Zapier](https://zapier.com) _Service connector_
