@@ -20,3 +20,8 @@
 - [GratiPay](https://gratipay.com/sparkiy/) _GitHub tips_
 - [Raygun](http://raygun.io) _Error logging and Issue integration_
 - [Zapier](https://zapier.com) _Service connector_
+
+## Advertisement
+
+- [Smaato](http://smaato.com/)
+- [AdDuplex](http://www.adduplex.com/)
