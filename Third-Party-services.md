@@ -20,6 +20,7 @@
 - [GratiPay](https://gratipay.com/sparkiy/) _GitHub tips_
 - [Raygun](http://raygun.io) _Error logging and Issue integration_
 - [Zapier](https://zapier.com) _Service connector_
+- [BrandFolder](https://brandfolder.com) _Brand assets for public_
 
 ## Advertisement
 
