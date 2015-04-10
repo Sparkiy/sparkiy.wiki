@@ -21,6 +21,8 @@
 - [Raygun](http://raygun.io) _Error logging and Issue integration_
 - [Zapier](https://zapier.com) _Service connector_
 - [BrandFolder](https://brandfolder.com) _Brand assets for public_
+- [StackShare](http://stackshare.io) _Stack sharing_
+- [Gitter](http://gitter.im) _Team communication_
 
 ## Advertisement
 
