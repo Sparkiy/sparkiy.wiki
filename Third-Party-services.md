@@ -3,6 +3,7 @@
 - [@sparkiycom](https://twitter.com/sparkiycom) Twitter
 - [sparkiycom](https://www.facebook.com/sparkiycom) Facebook
 - [YouTube](https://www.youtube.com/channel/UCijG1-85YQRUBOapzJYYCrg)
+- [Klout](https://klout.com)
 
 ## Active
 
